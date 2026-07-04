@@ -1,0 +1,543 @@
+.hero{
+    background-image: url(./Group\ 3653.png);
+    padding: 0px 70px;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.container{
+    display: flex;
+    flex-direction: column;
+    padding: 157px 0px;
+}
+.hero img:nth-child(1){
+    position: absolute;
+    z-index: -1;
+    width: 100vw;
+    height: 100vh;
+    object-fit: cover;
+    object-position: center;
+}
+.container h1{
+    max-width: 500px;
+    font-size: 48px;
+    line-height: 120%;
+    padding-bottom:24px;
+    font-weight: 600;
+}
+.container p{
+font-size: 18px;
+line-height: 150%;
+padding-bottom:20px;
+max-width: 512px;
+}
+.primary-button{
+    font-size: 18px;
+    line-height: 150%;
+    color: White;
+    background-color: var(--primary-color);
+    width: 170px;
+    height: 48px;
+    border: 0px;
+    border-radius: 24px;
+}
+.Top-Categories,.Featured-courses,.your-skill{
+    margin: 0px 70px;
+}
+.title-section{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-top: 56px;
+}
+.title-section button,.button-mobile{
+    height: 48px;
+    width: 161px;
+    font-weight: 500;
+    font-size: 18px;
+    border: 2px solid Grey;
+    border-radius: 24px;
+    background-color: transparent;
+}
+.button-mobile{
+    display: none;
+    margin-top: 25px;
+}
+.title{
+    display: inline ;
+}
+.title h2,.card img+p,.Featured-card h3,.information p:nth-child(1),.information h3,.number h4,.content h4,.start-Academy h5,.contact h6{
+    font-family: Exo;
+}
+.price,.number p,.Certification h5{
+    font-family: Jost;
+}
+.title h2{
+    font-weight: 600;
+    font-size: 32px;
+    line-height: 120%;
+    padding-bottom: 12px;
+}
+.title p{
+    font-size: 18px;
+    line-height: 150%;
+    color: #555555;
+}
+.options{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 31px;
+    justify-content: center;
+    padding-top: 50px;
+}
+.card{
+    width: 234px;
+    height: 234px;
+    border: 1px solid #EAEAEA;
+    border-radius: 20px;
+    padding: 57.5px 0px;
+    text-align:center;
+}
+.card:hover{
+    position: relative;
+    bottom: 16px;
+    box-shadow: 0px 4px 15px #0000001a;
+}
+.card:hover img+p{
+    color: var(--primary-color);
+}
+.card img+p{
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 120%;
+    padding-top: 24px;
+    padding-bottom: 12px;
+}
+.card p+p{
+    font-size: 18px;
+    color: #555555;
+}
+.cards{
+    display:flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.Featured-card{
+    width: 385px;
+    border-radius: 20px;
+    border: 1px solid #EAEAEA;
+}
+.description{
+    margin: 20px;
+}
+.description p:nth-child(1) span{
+    color: #555555;
+}
+.Featured-card hr{
+    opacity: 17%;
+    margin: 16px 0px;
+}
+.Featured-card h3{
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 120%;
+    max-width: 345px;
+    margin: 12px 0px 16px 0px;
+}
+.Photography {
+    height: 250px;
+}
+.Photography img{
+    border: 0;
+    width: 384px;
+    position: absolute;
+    border-radius: 20px 20px 0px 0px;
+}
+.Photography img+p{
+    position: relative;
+    z-index: 1;
+    background-color: black;
+    width: 114px;
+    height: 40px;
+    border-radius: 8px;
+    top: 20px;
+    left: 20px;
+    color: white;
+    text-align: center;
+    padding: 8px 0px;
+}
+.timeLine{
+    display: flex;
+    gap: 24px;
+}
+.timeLine p:nth-child(1)::before{
+    content: url(./Group.png);
+    padding: 4px 8px;
+    position: relative;
+    top: 1px;
+}
+.timeLine p+p::before{
+    content: url(./Vector.png);
+    padding: 4px 8px;
+
+}
+.free span{
+    color: #55BE24;
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 150%;
+    margin: 0px 8px;
+}
+.free del{
+    font-size: 18px;
+    color: #9D9D9D;
+}
+.price{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.price p{
+    font-weight: 500;
+    font-size: 18px;
+}
+.Start-Academy,.LearnPress{
+    margin: 70px;
+    background-size: cover;
+}
+.LearnPress{
+    background-image: url(./Group\ 3643.png) ;
+    height: 324px;
+    border-radius: 20px;
+}
+.information{
+    margin: 0px 50px;
+    width: 450px;
+}
+.information p:nth-child(1){
+    font-weight: 600;
+    line-height: 120%;
+    padding-top: 54.5px;
+}
+.information h3{
+    padding: 12px 0px 24px 0px;
+    font-weight: 600;
+    font-size: 32px;
+    line-height: 120%;
+}
+.information p:nth-child(1),.information h3+p{
+    color: #555555;
+}
+.information h3+p{
+    font-size: 18px;
+    line-height: 150%;
+    padding-bottom: 20px;
+}
+.Final-Information{
+    display: flex;
+    justify-content: space-between;
+    margin: 70px;
+}
+.number{
+    width: 284px;
+    text-align: center;
+    height: 161px;
+    border-radius: 20px;
+    padding: 40px;
+    background-color: #F5F5F5;
+}
+.number h4{
+    font-weight: 600;
+    font-size: 32px;
+    line-height: 120%;
+    color: var(--primary-color);
+}
+.number p{   
+    padding-top: 16px;
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 150%;
+}
+.your-skill{
+    display: flex;
+    justify-content: space-between;
+}
+.content{
+    padding: 42.5px 44px;
+}
+.content h4{
+    font-weight: 600;
+    font-size: 32px;
+    line-height: 120%;
+    width: 330px;
+}
+.content p{
+    max-width: 510px;
+    font-family: Jost;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 150%;
+    color: #555555;
+    padding: 24px 0px 16px 0px;
+}
+.total-Certification{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+}
+.Certification{
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    margin-bottom: 20px;
+}
+.Certification h5{
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 150%;
+}
+.Certification img{
+    height: 16px;
+}
+.your-skill img:nth-child(3){
+    display: none;
+}
+.Start-Academy{
+    background-image: url(./Group\ 3644.png);
+    height: 250px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 20px;
+}
+.start-Academy{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin: 18px;
+}
+.start-Academy img{
+    margin-right: 32px;
+}
+.start-Academy h5{
+    font-weight: 600;
+    font-size: 20px;
+}
+.buttons{
+    display: flex;
+}
+.buttons button:nth-child(2){
+    margin: 0px 18px 0px 20px;
+    width: 219px;
+}
+.buttons button:nth-child(1){
+    width: 156px;
+    height: 48px;
+    border-radius: 24px;
+    color: var(--primary-color);
+    border: 2px solid var(--primary-color);
+    background-color: transparent;
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 150%;
+}
+.Communication{
+    background-color: #F5F5F5;
+    padding: 50px 70px;
+    height: 458px;
+}
+.communication{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.contact > img:nth-child(1),.contact h6{
+    margin-bottom: 32px;
+}
+.contact p{
+    color: #555555;
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 150%;
+}
+.hover p:hover{
+    color: var(--primary-color);
+}
+.communication > :nth-child(2) a{
+    text-decoration: none;
+    color: #555555;
+}
+.communication > :nth-child(1) p{
+    font-weight: 400;
+    max-width: 341px;
+    font-size: 18px;
+    line-height: 150%;
+}
+.communication > :nth-child(2) div{
+    height: 135px;
+}
+.hover{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+.communication > :nth-child(3) p{
+    line-height: 250%;
+}
+.communication > :nth-child(4) p {
+    display: flex;
+    flex-direction: column;
+    font-weight: 400;
+}
+.communication > :nth-child(4) p span{
+    margin: 16px 0px;
+}
+.contact h6{
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 120%;
+}
+.contact a{
+    position: relative;
+}
+.social-icon{
+    display: flex;
+    gap: 12px;
+}
+.base:hover{
+    position: relative;
+}
+.icon-h{
+    display: none;
+}
+.icon:hover+.icon-h{
+    display: block;
+}
+.icon:hover{
+    display: none;
+}
+.communication+p{
+    text-align: center;
+    font-size: 18px;
+    color: #555555;
+    margin: 50px 0px;
+}
+@media screen and (max-width:992px) {
+    .hero{
+        padding: 0px 20px;
+        background-image: url(./Group\ 3630.png);
+    }
+    .container h1{
+        font-size: 32px;
+    }
+    .container{
+        text-align: center;
+        align-items: center;
+    }
+    .title-section{
+        margin-bottom: 40px;
+    }
+    .title-section button{
+        display: none;
+    }
+    .button-mobile{
+        display: block;
+        margin-top: 35px;
+    }
+    .Top-Categories,.Featured-courses{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    }
+    .options{
+        gap: 25px;
+        padding: 0px 63px 0px;
+    }
+    .title h2,.title{
+        text-align: center;
+    }
+    .cards{
+        flex-direction: column;
+        justify-content: center;
+        gap: 35px;
+    }
+    .Featured-card {
+        width: 320px;
+    }
+    .Photography img{
+        width: 318px;
+    }
+    .LearnPress{
+    background-image: url(./Vector\ \(1\).png);
+    border-radius: 0px;
+    margin:70px 0px;
+    }
+    .hero,.LearnPress{
+        background-size: cover;
+    }
+    .information{
+        width: 320px;
+        text-align: center;
+        margin: auto ;
+    }
+    .Final-Information{
+    flex-direction: column;
+    gap: 30px;
+    align-items: center;
+    margin:  70px 0px;
+    }
+    .your-skill, .Top-Categories,.Featured-courses{
+    margin: 0px 20px;
+    }
+    .your-skill{
+        flex-direction: column;
+    }
+    .your-skill > img:nth-child(1){
+        display: none;
+    }
+    .content{
+    padding: 0px;
+    }
+    .your-skill img:nth-child(3){
+        display: block;
+        margin-top: 24px;
+    }
+    .Start-Academy{
+        height: 400px;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        margin:70px 0px 0px 0px;
+        border-radius: 0px;
+        background-image: url(./Rectangle\ 143.png);
+        background-size: cover;
+    }
+    .start-Academy,.buttons{
+        flex-direction: column;
+        align-items: center;
+    }
+    .start-Academy h5{
+        padding: 16px 0px 24px 0px;
+    }
+    .start-Academy,.start-Academy img{
+        margin: 0px;
+    }
+    .start-Academy img{
+        width: 80px;
+    }
+    .buttons button:nth-child(1){
+        margin-bottom: 20px;
+    }
+    .communication{
+        flex-direction: column;
+        gap: 30px;
+    }
+    .Communication{
+        padding: 70px 20px 38px;
+        height: 100%;
+    }
+    .communication+p{
+        margin: 38px 0px 0px 0px ;
+    }
+}

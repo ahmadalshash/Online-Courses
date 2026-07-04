@@ -1,0 +1,267 @@
+.homepage{
+    display: flex;
+    width: 100%;
+    height: 60px;
+    padding: 18px 70px;
+    background-color: #F5F5F5;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 56px;
+}
+.homepage h1{
+    font-family: Jost;
+    font-weight: 400;
+    font-size: 16px;
+    color: #555555;
+}
+.homepage p{
+    color: #9D9D9D; 
+}
+.homepage img{
+    height: 16px;
+}
+.All-Articles{
+    margin: 0px 70px;
+}
+.title{
+    display: flex;
+    justify-content: space-between;
+    height: 43px;
+}
+.title h2{
+    font-family: Exo;
+    font-weight: 600;
+    font-size: 36px;
+    line-height: 120%;
+}
+.Search{
+    display:flex;
+    align-items: center;
+}
+.Search img{
+    width: 20px;
+}
+.Search input{
+    border: 0px;
+    font-family: Jost;
+    font-size: 18px;
+}
+.Search input:focus-visible{
+    outline: none
+}
+.Search input::placeholder{
+    color: #9D9D9D;
+}
+.icons img{
+    margin-right: 20px;
+}
+.search{
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid black;
+    margin-right:20px ;
+    height: 31px;
+}
+.icons{
+    height: 27px;
+}
+.cards{
+    display:flex;
+    flex-direction: row;
+    justify-content: center;
+    margin: 50px 0px 0px;
+    flex-wrap: wrap;
+    gap: 27px;
+}
+.Featured-card{
+    width: 385px;
+    border-radius: 20px;
+    border: 1px solid #EAEAEA;
+}
+.description{
+    margin: 20px;
+}
+.description p:nth-child(1) span{
+    color: #555555;
+}
+.Featured-card hr{
+    opacity: 17%;
+    margin: 16px 0px;
+}
+.Featured-card h3{
+    font-family: Exo;
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 120%;
+    max-width: 345px;
+    margin: 12px 0px 16px 0px;
+}
+.Photography {
+    height: 250px;
+}
+.Photography img{
+    border: 0;
+    width: 384px;
+    position: absolute;
+    border-radius: 20px 20px 0px 0px;
+}
+.timeLine{
+    display: flex;
+    gap: 24px;
+}
+.timeLine p:nth-child(1)::before{
+    content: url(./icon\ Blog\ .svg);
+    padding: 4px 8px;
+    position: relative;
+    top: 1px;
+}
+.description p{
+    line-height: 150%;
+    color: #555555;
+}
+.description > p{
+    font-size: 18px;
+    margin-top: 16px;
+}
+.Featured-card+img{
+    width: 288px;
+    margin-top:43px;
+}
+.Communication{
+    background-color: #F5F5F5;
+    padding: 50px 70px;
+    margin-top: 70px;
+    height: 458px;
+}
+.communication{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.contact > img:nth-child(1),.contact h6{
+    margin-bottom: 32px;
+}
+.contact p{
+    color: #555555;
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 150%;
+}
+.hover p:hover{
+    color: var(--primary-color);
+}
+.communication > :nth-child(2) a{
+    text-decoration: none;
+    color: #555555;
+}
+.communication > :nth-child(1) p{
+    font-weight: 400;
+    max-width: 341px;
+    font-size: 18px;
+    line-height: 150%;
+}
+.communication > :nth-child(2) div{
+    height: 135px;
+}
+.hover{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+
+}
+.communication > :nth-child(3) p{
+    line-height: 250%;
+}
+.communication > :nth-child(4) p {
+    display: flex;
+    flex-direction: column;
+    font-weight: 400;
+}
+.communication > :nth-child(4) p span{
+    margin: 16px 0px;
+}
+.contact h6{
+    font-family: Exo;
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 120%;
+}
+.contact a{
+    position: relative;
+}
+.social-icon{
+    display: flex;
+    gap: 12px;
+}
+.base:hover{
+    position: relative;
+}
+.icon-h{
+    display: none;
+}
+.icon:hover+.icon-h{
+    display: block;
+}
+.icon:hover{
+    display: none;
+}
+.communication+p{
+    text-align: center;
+    font-size: 18px;
+    color: #555555;
+    margin: 50px 0px;
+}
+@media screen and (max-width:992px){
+    .All-Articles{
+        margin: 0px 20px;
+        }
+        .cards{
+            gap: 35px;
+        }
+        .title{
+        flex-direction: column;
+        height: auto;
+        }
+        .title h2{
+            margin-bottom: 32px;
+        }
+        .icons{
+            display: flex;
+            flex-direction: row;
+        }
+        .Featured-card{
+        flex-direction: column;
+        width: 320px;
+        }
+        .Featured-card+img{
+            margin-top: 35px;
+        }
+        .description{
+        width: 280px;
+        margin: 20px;
+        }
+        .Photography{
+            width: auto;
+            height: 207px;
+        }
+        .Photography img{
+        border-radius: 20px 20px 0px 0px ;
+        height: 207px;
+        width: auto;
+        }
+        .communication{
+            flex-direction: column;
+            gap: 30px;
+        }
+        .Communication{
+            padding: 70px 20px 38px;
+            height: 100%;
+        }
+        .communication+p{
+            margin: 38px 0px 0px 0px ;
+        }
+        .homepage{
+            padding: 18px 20px;
+        }
+    
+}
